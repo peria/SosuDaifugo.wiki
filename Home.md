@@ -4,4 +4,4 @@
 AI 用が主眼になっているので、サーバー・クライアントモデルで通信し、プレイしてもらうことを想定しています。サーバーはゲームのディーラー、審判、成績統計などを一括で担う役割を持っている予定です。
 
 - [素数大富豪とは](https://github.com/peria/SosuDaifugo/wiki/%E7%B4%A0%E6%95%B0%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%A8%E3%81%AF)
-- [通信プロトコル]
+- [通信プロトコル](https://github.com/peria/SosuDaifugo/wiki/%E9%80%9A%E4%BF%A1%E3%83%97%E3%83%AD%E3%83%88%E3%82%B3%E3%83%AB)
